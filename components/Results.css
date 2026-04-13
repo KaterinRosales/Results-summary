@@ -1,0 +1,182 @@
+.results{
+    max-width: 380px;
+    margin: 0 auto;
+    border-radius:20px ;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+.resultado{
+    background: linear-gradient(to bottom, #7857ff, #2e2be9);
+    color: white;   
+    text-align: center;
+    padding: 30px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.titulo{
+    font-size: 24px;
+}
+.texto {
+  font-size: 14px;
+}
+.circulo{
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle, #4e21ca,#2421ca);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    flex-direction: column;
+}
+.circulo h1 {
+  margin: 0; 
+  font-size: 45px;
+}
+
+.circulo span {
+  font-size: 16px;
+  opacity: 0.7;
+}
+.btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+
+  border: none;
+  border-radius: 30px;
+
+  background: #303b5a;
+  color: white;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.btn:hover {
+  background: linear-gradient(to right, #7857ff, #2e2be9);
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.left img {
+  width: 20px;
+}
+.right {
+  font-weight: bold;
+}
+
+.total {
+  color: gray;
+}
+.score {
+  color: black;
+  font-weight: 700; 
+}
+.reaction {
+  background: #ffe5e5;
+  color: #ff5757;
+}
+
+.memory {
+  background: #fff4e5;
+  color: #ffb01f;
+}
+
+.verbal {
+  background: #e5fff7;
+  color: #00bd91;
+}
+
+.visual {
+  background: #e5f0ff;
+  color: #1125d4;
+}
+
+
+@media (min-width: 1024px) {
+.results{
+    display: flex;
+    max-width: none;
+    width: 1024px;
+    height: 800px;
+    margin: auto;
+    border-radius:20px ;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+.resultado {
+    width: 50%;
+    border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+    padding: 40px;
+  }
+
+  .summary {
+    width: 50%;
+    padding: 40px;
+  }
+  body {
+    
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.titulo {
+    font-size: 24px;
+  }
+
+  .resultado h2 {
+    font-size: 32px;
+  }
+
+  .texto {
+    font-size: 16px;
+  }
+
+  .summary h3 {
+    font-size: 22px;
+  }
+
+  .score {
+    font-size: 20px;
+  }
+  .reaction {
+  background: rgba(255, 87, 87, 0.1);
+  color: #ff5757;
+}
+
+.memory {
+  background: rgba(255, 176, 31, 0.1);
+  color: #ffb01f;
+}
+
+.verbal {
+  background: rgba(0, 189, 145, 0.1);
+  color: #00bd91;
+}
+
+.visual {
+  background: rgba(17, 37, 212, 0.1);
+  color: #1125d4;
+}
+}
